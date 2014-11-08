@@ -57,7 +57,7 @@ The versions 1.5, 1.6, 1.7 and 1.10.9, 1.10.10 are not compatible with catch-exc
 ## PowerMock
 
 
-catch-exception-1.3.2 *optionally* uses [http://code.google.com/p/powermock/ Powermock 1.5.5] in order to catch exceptions thrown by final classes.
+catch-exception-1.3.2 *optionally* uses [Powermock](http://code.google.com/p/powermock/) in order to catch exceptions thrown by final classes.
 
 The maven coordinates of that dependency are
 
