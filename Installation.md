@@ -63,7 +63,7 @@ catch-exception-1.3.2 *optionally* uses [http://code.google.com/p/powermock/ Pow
 
 The maven coordinates of that dependency are
 
-{{{
+```xml
 <dependency>
   <groupId>org.powermock</groupId>
   <artifactId>powermock-module-junit4</artifactId>
@@ -76,6 +76,6 @@ The maven coordinates of that dependency are
   <version>1.5.5</version>
   <scope>test</scope>
 </dependency>
-}}}
+```
 
 The library requires at least PowerMock 1.5.5. Successfully tested versions are 1.5.6, 1.5.5, 1.5.4, 1.5.2, 1.5.1, 1.5.
