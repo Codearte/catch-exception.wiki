@@ -1,13 +1,11 @@
 Prerequisites
 ---
 
-catch-exception-1.3.2 *requires JDK 1.6* due to [http://code.google.com/p/catch-exception/wiki/Jdk15CompilerIssue a compiler issue of JDK 1.5].
+catch-exception-1.3.2 *requires JDK 1.6* due to [a compiler issue of JDK 1.5](http://code.google.com/p/catch-exception/wiki/Jdk15CompilerIssue).
 
+# Download 
 
-
-= Download =
-
-catch-exception-1.3.2 can be downloaded from [http://search.maven.org/#artifactdetails|eu.codearte.catch-exception|catch-exception|1.3.2|](Maven Central).
+catch-exception-1.3.2 can be downloaded from [Maven Central](http://search.maven.org/#artifactdetails|eu.codearte.catch-exception|catch-exception|1.3.2|).
 
 The Maven coordinates are
 ```xml
@@ -40,11 +38,11 @@ Users who do not use Maven or another dependeny management tool have to manually
 
 ## Mockito
 
-catch-exception-1.3.2 depends on [http://code.google.com/p/mockito/](Mockito).
+catch-exception-1.3.2 depends on [Mockito](https://code.google.com/p/mockito/).
 
 The maven coordinates of that dependency are
 
-```
+```xml
 <dependency>
   <groupId>org.mockito</groupId>
   <artifactId>mockito-core</artifactId>
